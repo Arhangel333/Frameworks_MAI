@@ -31,7 +31,7 @@ Frameworks_MAI/
 ├── lab5_gradient_boosting.ipynb   # Лабораторная №5: Градиентный бустинг
 └── summary_labs_1_5.ipynb         # Итоговое сравнение всех 5 алгоритмов
 
-
+```
 
 ## 🔬 Краткие итоги по лабораторным работам
 
@@ -86,10 +86,11 @@ Frameworks_MAI/
    ```bash
    git clone https://github.com/Arhangel333/Frameworks_MAI.git
    cd Frameworks_MAI
-
+    ```
 2. Установите зависимости:
+   ```bash
 
 pip install -r requirements.txt
-
+   ```
 3. Откройте Jupyter Notebook и запустите файлы в порядке от lab1 до summary_labs_1_5.
 (Примечание: датасет загружается автоматически через kagglehub при первом запуске ячеек загрузки данных).
