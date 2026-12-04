@@ -89,8 +89,7 @@ Frameworks_MAI/
     ```
 2. Установите зависимости:
    ```bash
-
-pip install -r requirements.txt
+   pip install -r requirements.txt
    ```
 3. Откройте Jupyter Notebook и запустите файлы в порядке от lab1 до summary_labs_1_5.
 (Примечание: датасет загружается автоматически через kagglehub при первом запуске ячеек загрузки данных).
